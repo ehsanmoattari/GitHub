@@ -1,0 +1,46 @@
+/* =========================================
+    SALON PLATFORM
+    TYPOGRAPHY SYSTEM
+   ========================================= */
+
+body {
+    font-family: var(--font-primary);
+    font-size: var(--font-size-base);
+    font-weight: var(--font-weight-regular);
+    line-height: var(--line-height-normal);
+    color: var(--color-text);
+    background-color: var(--color-background);
+}
+
+/* Headings */
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+    font-family: var(--font-heading);
+    font-weight: var(--font-weight-semibold);
+    line-height: var(--line-height-tight);
+    color: var(--color-secondary);
+}
+
+/* Paragraphs */
+
+p {
+    line-height: var(--line-height-relaxed);
+}
+
+/* Small text */
+
+small {
+    font-size: var(--font-size-sm);
+}
+
+/* Selection */
+
+::selection {
+    color: var(--color-text-inverse);
+    background-color: var(--color-primary);
+}
