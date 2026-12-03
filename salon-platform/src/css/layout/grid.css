@@ -1,0 +1,47 @@
+/* =========================================
+    SALON PLATFORM
+    RESPONSIVE GRID SYSTEM
+   ========================================= */
+
+/* Base Grid */
+
+.grid {
+    display: grid;
+    gap: var(--space-6);
+}
+
+/* Two Columns */
+
+.grid-2 {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+/* Three Columns */
+
+.grid-3 {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+/* Four Columns */
+
+.grid-4 {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+}
+
+/* Tablet */
+
+@media (max-width: 768px) {
+    .grid-4 {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+/* Mobile */
+
+@media (max-width: 600px) {
+    .grid-2,
+    .grid-3,
+    .grid-4 {
+        grid-template-columns: 1fr;
+    }
+}
