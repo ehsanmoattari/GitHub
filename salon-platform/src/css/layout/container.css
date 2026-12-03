@@ -1,0 +1,20 @@
+/* =========================================
+    SALON PLATFORM
+    CONTAINER SYSTEM
+   ========================================= */
+
+/* Standard content container */
+
+.container {
+    width: min(calc(100% - (var(--page-padding) * 2)), var(--container-width));
+
+    margin-inline: auto;
+}
+
+/* Wide content container */
+
+.container-wide {
+    width: min(calc(100% - (var(--page-padding) * 2)), var(--container-wide));
+
+    margin-inline: auto;
+}
