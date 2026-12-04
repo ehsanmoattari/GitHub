@@ -1,0 +1,88 @@
+/* =========================================
+    SALON PLATFORM
+    BUTTON SYSTEM
+   ========================================= */
+
+/* Base Button */
+
+.btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: var(--space-2);
+
+    min-height: 44px;
+    padding: var(--space-3) var(--space-6);
+
+    border: 1px solid transparent;
+    border-radius: var(--radius-md);
+
+    font-family: inherit;
+    font-size: var(--font-size-sm);
+    font-weight: var(--font-weight-semibold);
+    line-height: 1;
+
+    text-align: center;
+    cursor: pointer;
+
+    transition:
+        background-color var(--transition-normal),
+        color var(--transition-normal),
+        border-color var(--transition-normal),
+        transform var(--transition-normal);
+}
+
+/* Primary Button */
+
+.btn-primary {
+    color: var(--color-text-inverse);
+    background-color: var(--color-primary);
+}
+
+.btn-primary:hover {
+    background-color: var(--color-primary-hover);
+}
+
+/* Secondary Button */
+
+.btn-secondary {
+    color: var(--color-secondary);
+    background-color: transparent;
+    border-color: var(--color-secondary);
+}
+
+.btn-secondary:hover {
+    color: var(--color-text-inverse);
+    background-color: var(--color-secondary);
+}
+
+/* Disabled State */
+
+.btn:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+/* Keyboard Accessibility */
+
+.btn:focus-visible {
+    outline: var(--focus-outline);
+    outline-offset: var(--focus-outline-offset);
+}
+
+/* Full Width */
+
+.btn-block {
+    width: 100%;
+}
+
+.container > h1 {
+    margin-bottom: var(--space-8);
+}
+
+.grid > section {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: var(--space-3);
+}
