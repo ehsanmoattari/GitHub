@@ -1,0 +1,138 @@
+/* ========================================
+    Hero Section
+======================================== */
+
+.hero {
+    position: relative;
+    isolation: isolate;
+    display: flex;
+    align-items: center;
+    min-height: clamp(560px, 75vh, 760px);
+    overflow: hidden;
+}
+
+/* Hero Background Image */
+
+.hero-image {
+    position: absolute;
+    inset: 0;
+    z-index: -2;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+}
+
+/* Dark Overlay */
+
+.hero::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+
+    background: linear-gradient(
+        90deg,
+        var(--color-overlay-strong) 0%,
+        var(--color-overlay-medium) 55%,
+        var(--color-overlay-soft) 100%
+    );
+}
+
+/* Hero Content Layout */
+
+.hero-container {
+    position: relative;
+    z-index: 1;
+}
+
+.hero-content {
+    max-width: 680px;
+}
+
+/* Hero Typography */
+
+.hero-eyebrow {
+    margin-bottom: var(--space-4);
+    color: var(--color-primary-light);
+    font-size: var(--font-size-sm);
+    font-weight: var(--font-weight-bold);
+    letter-spacing: 0.16em;
+}
+
+.hero-title {
+    margin-bottom: var(--space-6);
+    color: var(--color-text-inverse);
+    font-size: var(--font-size-display);
+    font-weight: var(--font-weight-bold);
+    line-height: var(--line-height-tight);
+}
+
+.hero-description {
+    max-width: 560px;
+    margin-bottom: var(--space-8);
+    color: var(--color-text-inverse);
+    font-size: var(--font-size-lg);
+    line-height: var(--line-height-relaxed);
+}
+
+/* Hero Actions */
+
+.hero-actions {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: var(--space-6);
+}
+
+.hero-secondary-link {
+    color: var(--color-text-inverse);
+    font-weight: var(--font-weight-semibold);
+    text-decoration: none;
+    transition: color var(--transition-normal);
+}
+
+.hero-secondary-link:hover {
+    color: var(--color-text-inverse-hover);
+}
+
+.hero-secondary-link:focus-visible {
+    outline: var(--focus-outline);
+    outline-offset: 4px;
+}
+
+/* ========================================
+    Hero — Mobile Responsive
+======================================== */
+
+@media (max-width: 600px) {
+    .hero {
+        min-height: 560px;
+    }
+
+    .hero-image {
+        object-position: center;
+    }
+
+    .hero::before {
+        background: linear-gradient(
+            90deg,
+            var(--color-overlay-strong) 0%,
+            var(--color-overlay-medium) 100%
+        );
+    }
+
+    .hero-content {
+        max-width: 100%;
+    }
+
+    .hero-description {
+        line-height: var(--line-height-normal);
+    }
+
+    .hero-actions {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: var(--space-4);
+    }
+}

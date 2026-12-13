@@ -26,12 +26,17 @@
     --color-text: #252525;
     --color-text-muted: #6b6b6b;
     --color-text-inverse: #ffffff;
+    --color-text-inverse-hover: #d6b77d;
 
     --color-border: #e5e1db;
 
     --color-success: #287a52;
     --color-error: #c0392b;
     --color-warning: #b7791f;
+
+    --color-overlay-strong: rgba(24, 32, 42, 0.88);
+    --color-overlay-medium: rgba(24, 32, 42, 0.72);
+    --color-overlay-soft: rgba(24, 32, 42, 0.48);
 
     /* -------------------------------------
         3. TYPOGRAPHY
@@ -48,6 +53,7 @@
     --font-size-2xl: 1.5rem;
     --font-size-3xl: 2rem;
     --font-size-4xl: 2.5rem;
+    --font-size-display: clamp(2.5rem, 5vw, 4.5rem);
 
     --font-weight-regular: 400;
     --font-weight-medium: 500;
